@@ -1,0 +1,9 @@
+{
+  "name": "prospecta-imovel",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Radar inteligente de prospecção de agências imobiliárias",
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}
